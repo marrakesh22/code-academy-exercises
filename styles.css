@@ -1,0 +1,20 @@
+body {
+  margin: 0;
+  background: #111;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+}
+
+.gallery {
+  display: flex;
+  gap: 20px;
+}
+
+.gallery img {
+  width: 300px;
+  height: auto;
+  object-fit: contain;
+  border-radius: 8px;
+}
